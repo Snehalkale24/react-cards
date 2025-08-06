@@ -1,0 +1,36 @@
+.container{
+     display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding:20px;
+}
+.students-cards{
+    border:1px solid rgb(255, 188, 188);
+    border-radius: 10px;
+    margin-left: 20px;
+    padding: 10px;
+    margin:10px;
+    box-shadow: 0 0 10px black;
+    width: 400px;
+    position: relative;
+}
+.name{
+      font-size: 15px;
+    font-weight: bold;
+}
+.desc{
+    text-align: center;
+    margin:30px;
+}
+.img{
+    height: 90px;
+    top:40px;
+    right:20px;
+    position: absolute;
+
+}
+h2{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:rgb(118, 26, 26);
+}
+
